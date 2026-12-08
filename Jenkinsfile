@@ -11,6 +11,7 @@ pipeline {
 	echo "================================"
 
        sh '''
+       
 	cd ./src/main
         javac App.java
         '''
@@ -35,7 +36,10 @@ pipeline {
 	
 	steps {
 	
+
+      
 	sh '''
+        cd ./src/main
 	java App
 	'''
 		}
