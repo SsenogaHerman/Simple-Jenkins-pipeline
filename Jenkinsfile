@@ -10,10 +10,10 @@ pipeline {
 	echo "executing build stage"
 	echo "================================"
 
-
+       sh '''
 	cd ./src/main
         javac App.java
-
+        '''
 
 	}
 
@@ -34,7 +34,10 @@ pipeline {
 	stage('deploy'){
 	
 	steps {
+	
+	sh '''
 	java App
+	'''
 		}
 	
 	}
